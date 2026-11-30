@@ -9,6 +9,7 @@
 - **作者：** L-Pulse（[GitHub](https://github.com/L-Pulse)）
 - **版权所有：** © 2026 L-Pulse
 - **项目地址：** https://github.com/L-Pulse/TouchDesigner-Hanhua
+- **下载：** [最新 Release](https://github.com/L-Pulse/TouchDesigner-Hanhua/releases/latest)
 
 ![OP Create Dialog](docs/images/op-create-dialog.png)
 
@@ -30,7 +31,7 @@
 
 ## 安装
 
-1. 下载 `TouchDesigner汉化插件.tox`。
+1. 从 [Releases](https://github.com/L-Pulse/TouchDesigner-Hanhua/releases/latest) 下载 `TouchDesigner-Hanhua-v1.0.tox`（仓库根目录中的 `TouchDesigner汉化插件.tox` 内容相同）。
 2. 直接把它拖进 TouchDesigner 项目。
 3. 项目中会出现名为 `TDCN_Localization` 的组件（文件名是 `TouchDesigner汉化插件.tox`），默认已启用。
 4. 打开 OP Create Dialog（在网络编辑器中按 `Tab`）即可看到双语界面。
