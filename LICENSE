@@ -1,0 +1,57 @@
+TouchDesigner 汉化插件 (TouchDesigner Chinese Localization)
+Copyright © 2026 L-Pulse. All rights reserved.
+作者 / Author: L-Pulse — https://github.com/L-Pulse
+
+---
+
+## 中文授权条款
+
+本插件免费提供给个人、学习和商业项目使用，**无需支付费用**，但必须保留本版权声明和作者署名。
+
+未经著作权人 **L-Pulse** 的书面许可，不得：
+
+1. 重新分发、转售、出租、出借本插件或其任何修改版本；
+2. 改名、换皮、去除作者信息后发布；
+3. 将本插件或其主要部分作为其他产品的一部分进行分发；
+4. 移除或修改本版权声明、作者署名和来源链接。
+
+允许的行为：
+
+- 在个人、学习、商业项目中使用本插件；
+- 在保留完整版权声明和作者署名的前提下，引用本项目页面；
+- 为适配新版本 TouchDesigner 而进行的本地修改（仅限自用，不得发布修改版）。
+
+## English License Terms
+
+This plugin is provided free of charge for personal, educational and commercial
+project use, provided that this copyright notice and author attribution are
+retained.
+
+Without prior written permission from L-Pulse, you may NOT:
+
+1. redistribute, sublicense, sell, rent or lend this plugin or any modified version;
+2. rename, rebrand, or publish a modified version as your own;
+3. distribute this plugin or a substantial portion of it as part of another product;
+4. remove or alter this copyright notice, author attribution, or source link.
+
+Permitted:
+
+- use the plugin in personal, educational and commercial projects;
+- reference this project with the complete copyright notice and attribution;
+- make local modifications for compatibility with a new TouchDesigner version
+  (for personal use only; do not publish modified versions).
+
+## No Warranty
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHOR BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN
+ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION
+WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+---
+
+TouchDesigner is a trademark of Derivative Inc. This project is not affiliated
+with or endorsed by Derivative Inc. The plugin does not redistribute
+TouchDesigner source code or installation files.
